@@ -15,3 +15,5 @@ $ git pull
 $ git tag v1.0.0
 $ git push --tags
 ```
+
+This will start the CI builds. If all builds are successful, binaries for Windows, OSX and Linux will be uploaded to the [tagged release](https://github.com/mobingilabs/mocli/releases). The last part of the process is to edit the release notes and add the list of bug fixes.
