@@ -21,3 +21,5 @@ $ mocli stack list --runenv=qa
 
 * https://api.mobingi.com
 * https://registry.mobingi.com
+
+_Note_: This doc needs to be updated based on [#7](https://github.com/mobingilabs/mocli/issues/7) issue.
