@@ -7,7 +7,7 @@ We are using [GitHub Releases](https://help.github.com/articles/about-releases/)
 
 ### Workflow
 
-We only use lightweight tags for releases. This is because as of this writing, AppVeyor cannot start a build when you use annotated tags.
+We only use lightweight tags for releases. This is because as of this writing, AppVeyor cannot start a build when you use annotated tags. See [this discussion](http://help.appveyor.com/discussions/problems/3960-build-on-tag-wrongly-thinks-its-on-a-different-branch-than-master#comment_38902190) for more information.
 
 ```
 $ git checkout master
