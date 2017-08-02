@@ -4,3 +4,7 @@ We are using [GitHub Releases](https://help.github.com/articles/about-releases/)
 
 * [Travis CI](https://travis-ci.org/) - for Linux and OSX builds
 * [AppVeyor](https://ci.appveyor.com/) - for Windows builds
+
+### Workflow
+
+We only use lightweight tags for releases. This is because as of this writing, AppVeyor cannot start a build when you use annotated tags.
