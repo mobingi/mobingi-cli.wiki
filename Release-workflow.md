@@ -9,6 +9,16 @@ We are using [GitHub Releases](https://help.github.com/articles/about-releases/)
 
 We only use lightweight tags for releases. This is because as of this writing, AppVeyor cannot start a build when you use annotated tags. See [this discussion](http://help.appveyor.com/discussions/problems/3960-build-on-tag-wrongly-thinks-its-on-a-different-branch-than-master) for more information.
 
+For the tag name, we follow the format `v{major}.{minor}.{patch}`. For example:
+
+```
+v1.0.0
+v1.2.3-rc
+v1.2.3-beta
+```
+
+Basically, the release can be done like this:
+
 ```
 $ git checkout master
 $ git pull
