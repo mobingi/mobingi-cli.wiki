@@ -1,1 +1,1 @@
-Copyright © Mobinghi Corporation. 2017. All Rights Reserved.
+Copyright © Mobingi Corporation. 2017. All Rights Reserved.
