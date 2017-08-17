@@ -19,6 +19,8 @@ v1.2.3-beta
 
 Basically, the release can be done like this:
 
+Update version information in `cmd/version.go`.
+
 ```
 $ git checkout master
 $ git pull
