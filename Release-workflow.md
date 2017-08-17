@@ -17,9 +17,7 @@ v1.2.3-rc
 v1.2.3-beta
 ```
 
-Basically, the release can be done like this:
-
-Update version information in `cmd/version.go`.
+Before starting the release workflow, be sure to update the version information in `cmd/version.go`. After that, the release can be done like this:
 
 ```
 $ git checkout master
