@@ -1,1 +1,1 @@
-Copyright © Mobingi Corporation. 2017. All Rights Reserved.
+Copyright © [Mobingi](https://mobingi.co.jp/) Corporation. 2017. All Rights Reserved.
